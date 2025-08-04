@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Banco Pichincha - Banca Web Avanzada</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Rubik:wght@400;600&display=swap" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2 class="logo">Banco Pichincha</h2>
+        <button id="sidebar-toggle" aria-label="Toggle sidebar"><i class="fas fa-bars"></i></button>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="#dashboard" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="#saldos"><i class="fas fa-wallet"></i> Saldos</a></li>
+          <li><a href="#pagos"><i class="fas fa-file-invoice-dollar"></i> Pagos</a></li>
+          <li><a href="#transferencias"><i class="fas fa-exchange-alt"></i> Transferencias</a></li>
+          <li><a href="#token"><i class="fas fa-key"></i> Token</a></li>
+          <li><a href="#perfil"><i class="fas fa-user-circle"></i> Perfil</a></li>
+          <li><a href="#ayuda"><i class="fas fa-question-circle"></i> Ayuda</a></li>
+        </ul>
+      </nav>
+      <button id="dark-mode-toggle" title="Activar modo oscuro"><i class="fas fa-moon"></i></button>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content">
+      <header class="topbar">
+        <div class="search-box">
+          <input type="text" placeholder="Buscar transacciones, pagos..." aria-label="Buscar" />
+          <button><i class="fas fa-search"></i></button>
+        </div>
+        <div class="topbar-right">
+          <button class="icon-btn" id="notif-btn" aria-label="Notificaciones">
+            <i class="fas fa-bell"></i>
+            <span class="notif-badge">3</span>
+          </button>
+          <button class="icon-btn" aria-label="Perfil usuario">
+            <i class="fas fa-user"></i>
+          </button>
+        </div>
+      </header>
+
+      <section id="dashboard" class="dashboard-section">
+        <h1>Bienvenido, Eduardo</h1>
+        <p class="subtitle">Tu banca digital segura y moderna</p>
+
+        <div class="cards-grid">
+          <div class="card saldo-card">
+            <div class="card-icon"><i class="fas fa-wallet"></i></div>
+            <div class="card-info">
+              <h2>Saldos</h2>
+              <p>$12,450.75</p>
+            </div>
+            <button class="btn-primary">Ver detalles</button>
+          </div>
+
+          <div class="card pagos-card">
+            <div class="card-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+            <div class="card-info">
+              <h2>Pagos</h2>
+              <p>Paga tus servicios fácilmente</p>
+            </div>
+            <button class="btn-primary">Realizar pago</button>
+          </div>
+
+          <div class="card transferencias-card">
+            <div class="card-icon"><i class="fas fa-exchange-alt"></i></div>
+            <div class="card-info">
+              <h2>Transferencias</h2>
+              <p>Envía dinero a otros bancos</p>
+            </div>
+            <button class="btn-primary">Nueva transferencia</button>
+          </div>
+
+          <div class="card token-card">
+            <div class="card-icon"><i class="fas fa-key"></i></div>
+            <div class="card-info">
+              <h2>Token</h2>
+              <p>Seguridad avanzada para ti</p>
+            </div>
+            <button class="btn-primary">Gestionar token</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="saldos" class="dashboard-section hidden">
+        <h2>Saldos</h2>
+        <p>Aquí podrás ver el detalle de tus cuentas y movimientos recientes.</p>
+        <!-- Aquí se pueden agregar tablas o gráficos -->
+      </section>
+
+      <section id="pagos" class="dashboard-section hidden">
+        <h2>Pagos</h2>
+        <p>Realiza pagos de servicios, tarjetas y más.</p>
+      </section>
+
+      <section id="transferencias" class="dashboard-section hidden">
+        <h2>Transferencias</h2>
+        <p>Envía dinero a cualquier cuenta nacional.</p>
+      </section>
+
+      <section id="token" class="dashboard-section hidden">
+        <h2>Token</h2>
+        <p>Gestiona la seguridad de tus transacciones.</p>
+      </section>
+
+      <section id="perfil" class="dashboard-section hidden">
+        <h2>Perfil</h2>
+        <p>Actualiza tus datos personales y configuraciones.</p>
+      </section>
+
+      <section id="ayuda" class="dashboard-section hidden">
+        <h2>Ayuda</h2>
+        <p>Consulta nuestras preguntas frecuentes o contacta soporte.</p>
+      </section>
+    </main>
+  </div>
+
+  <div id="notif-popup" class="notif-popup hidden" role="alert" aria-live="assertive">
+    <h3>Notificaciones</h3>
+    <ul>
+      <li>Pago de luz programado para el 10 de agosto.</li>
+      <li>Tu token fue actualizado con éxito.</li>
+      <li>Transferencia enviada a Juan Pérez.</li>
+    </ul>
+    <button id="close-notif" aria-label="Cerrar notificaciones"><i class="fas fa-times"></i></button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
